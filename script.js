@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const CONFIG = {
-        API_URL: 'https://thyroid-backend.onrender.com/predict' // Replace with your live Render URL
+        API_URL: 'https://thyroid-backend-lq8y.onrender.com/predict' // Replace with your live Render URL
     };
 
     const scanMessages = [
